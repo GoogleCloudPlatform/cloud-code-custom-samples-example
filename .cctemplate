@@ -1,23 +1,12 @@
 {
-    "metadata": {
-        "version": "1"
-    },
-    "templates": [
-        {
-            "path": "file-sync-example",
-            "name": "File Sync Example",
-            "description": "A Node.js and Python app demonstrating Cloud Code's file sync capability."
-        },
-        {
-            "path": "hello-world",
-            "name": "Golang Hello World App",
-            "description": "A simple golang sample"
-        },
-        {
-            "path": "kubernetes-custom-sample/nodejs",
-            "name": "Kubernetes Custom Sample - Node.js",
-            "description": "A two-service sample with a MongoDB database run on Kubernetes"
-        }
-
-    ]
+  "metadata": {
+    "version": "1"
+  },
+  "templates": [
+    {
+      "path": "hello-world",
+      "name": "Golang Hello World App",
+      "description": "A simple golang sample"
+    }
+  ]
 }
