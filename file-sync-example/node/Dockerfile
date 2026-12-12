@@ -1,4 +1,4 @@
-FROM node:18.3-alpine
+FROM node:26.15-alpine
 
 USER node
 RUN mkdir /home/node/app
